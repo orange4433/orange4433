@@ -2,7 +2,7 @@
 
 **Peking University | Mathematics, Machine Learning & Planetary Science**
 
-I studied physics (geophysics) and mathematics and applied mathematics at Peking University. My work combines physical modeling, time-series analysis, and machine learning to study planetary environments and energy systems.
+I studied physics (geophysics) and mathematics and applied mathematics at Peking University. My work combines physical modeling, time-series analysis, and machine learning to study planetary environments and financial markets.
 
 ## Research
 
